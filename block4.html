@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Block 4 course summaries from Kyle Meyer's CVTC Data Analyst academic portfolio.">
+<title>Block 4 Courses | Kyle Meyer</title>
+<style>
+    /* Deliberately matches the simple Week 2 portfolio design. */
+    :root { --navy: #223b57; --blue: #175d94; --border: #d8e0e7; --muted: #5c6873; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #242d35; background: #f7f9fb; line-height: 1.6; }
+    header { background: var(--navy); color: white; padding: 34px 20px 28px; }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    header h1 { font-size: 2rem; margin: 0 0 4px; }
+    header p { margin: 0; color: #e0e9f1; }
+    nav { background: #e9eff4; border-bottom: 1px solid var(--border); }
+    nav .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 12px 20px; }
+    nav a { color: var(--navy); text-decoration: none; font-weight: bold; font-size: .92rem; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    main { padding: 28px 20px 56px; }
+    section { margin-bottom: 24px; background: white; border: 1px solid var(--border); border-radius: 5px; padding: 22px 24px; }
+    h2 { margin: 0 0 10px; color: var(--navy); font-size: 1.35rem; }
+    h3 { font-size: 1.02rem; margin: 15px 0 5px; color: var(--navy); }
+    p { margin: 8px 0 0; }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 4px 0; }
+    .draft-note { padding: 12px 16px; background: #f0f5f9; border-left: 4px solid var(--blue); margin-bottom: 24px; }
+    .evidence { border: 1px dashed #b1bfca; border-radius: 3px; background: #fbfcfd; padding: 12px 14px; margin-top: 15px; color: #586571; }
+    .evidence strong { color: #35495a; }
+    .small { color: var(--muted); font-size: .9rem; }
+    a { color: var(--blue); }
+    footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 18px 20px 34px; }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.65rem; }
+      section { padding: 18px; }
+      nav .wrap { gap: 8px 16px; }
+    }
+  
+    /* Course screenshots are displayed without changing the simple layout. */
+    .course-example { margin: 18px 0 0; }
+    .course-example img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 3px; background: #fff; }
+    .course-example figcaption { margin-top: 7px; color: var(--muted); font-size: .9rem; }
+    .course-example a { display: block; }
+    .course-example img:hover { border-color: var(--blue); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Block 4 Coursework</h1>
+    <p>Academic Portfolio | IT – Data Analyst | Chippewa Valley Technical College</p>
+  </div>
+</header>
+<nav aria-label="Main navigation">
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="block1.html">Block 1</a>
+    <a href="block2.html">Block 2</a>
+    <a href="block3.html">Block 3</a>
+    <a href="block4.html" aria-current="page">Block 4</a>
+  </div>
+</nav>
+<main class="wrap">
+  <div class="draft-note"><strong>Block 4 — Fourth Semester.</strong> This page covers four courses from the final semester and includes examples of my Power BI reporting work.</div>
+
+  <section id="machine-learning">
+    <h2>Machine Learning</h2>
+    <p>This course introduced me to how machine learning uses data to find patterns and make predictions. I learned about different types of machine learning and the steps involved in building and interpreting a model.</p>
+    <h3>Topics and skills covered</h3>
+    <ul>
+      <li>Supervised, unsupervised, and reinforcement learning.</li>
+      <li>The basic machine learning process and the importance of preparing useful data.</li>
+      <li>Exploring machine learning algorithms with Python and related libraries.</li>
+      <li>Understanding and interpreting predictions made by machine learning models.</li>
+    </ul>
+  </section>
+
+  <section id="security">
+    <h2>Data Security &amp; Privacy</h2>
+    <p>This class focused on protecting sensitive information and understanding how security and privacy affect organizations. We covered data protection requirements, database security, common threats, and responses to security incidents.</p>
+    <h3>Topics and skills covered</h3>
+    <ul>
+      <li>Protecting personally identifiable information and understanding privacy requirements such as GDPR, CCPA, and HIPAA.</li>
+      <li>Managing SQL Server access, user permissions, and data encryption concepts.</li>
+      <li>Recognizing phishing, social engineering, and common network security risks.</li>
+      <li>Understanding security incidents, data breaches, and response planning.</li>
+    </ul>
+  </section>
+
+  <section id="bi-visualization">
+    <h2>BI Data 3 – Visualization</h2>
+    <p>In this course, I worked on presenting data clearly through dashboards and visualizations. One of my projects involved exploring airline and passenger information in Power BI.</p>
+    <h3>Topics and skills demonstrated</h3>
+    <ul>
+      <li>Creating a dashboard with summary measures and multiple chart types.</li>
+      <li>Comparing passenger counts across countries and flight records by status.</li>
+      <li>Displaying pilot and airport activity using bar charts.</li>
+      <li>Organizing visuals so users can review different parts of the data.</li>
+    </ul>
+    <figure class="course-example">
+      <a href="images/block4-bi-data3-airline-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size airline data analysis dashboard screenshot">
+        <img src="images/block4-bi-data3-airline-dashboard.png" alt="Power BI airline dashboard with passenger and airport counts, flight status chart, pilot flights, and country and airport bar charts" loading="lazy">
+      </a>
+      <figcaption><strong>BI Data 3 example:</strong> My Airline Data Analysis dashboard shows passenger counts, flight status, top pilots by number of flights, and comparisons by country and airport. Click the image to view it full size.</figcaption>
+    </figure>
+  </section>
+
+  <section id="capstone">
+    <h2>Data Analytics Capstone</h2>
+    <p>I'm currently taking the capstone course, where I'm using an e-commerce dataset to work through data analysis and reporting. The project brings together database queries, data preparation, relationships, measures, and visual reporting.</p>
+    <h3>Topics and skills demonstrated</h3>
+    <ul>
+      <li>Working with e-commerce data to analyze sales and order activity.</li>
+      <li>Preparing data and creating Power BI measures for totals and averages.</li>
+      <li>Comparing monthly sales, order status, and product-category performance.</li>
+      <li>Presenting results in a report that summarizes business activity.</li>
+    </ul>
+    <figure class="course-example">
+      <a href="images/block4-capstone-ecommerce-sales.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size e-commerce sales performance report screenshot">
+        <img src="images/block4-capstone-ecommerce-sales.png" alt="Power BI e-commerce report showing total sales R$13.59M, about 99K orders, average order value R$137.75, monthly sales, order status, and product categories" loading="lazy">
+      </a>
+      <figcaption><strong>Capstone example:</strong> This Power BI sales summary displays R$13.59M in total sales, about 99K orders, and an average order value of R$137.75. It also shows a monthly trend, order statuses, and the top product categories by sales. Click the image to view it full size.</figcaption>
+    </figure>
+  </section>
+</main>
+<footer>CVTC Academic Portfolio • November 2026</footer>
+</body>
+</html>
