@@ -1,23 +1,33 @@
-# Academic Portfolio — Block 1 Update
+# Kyle Meyer — Academic Portfolio
 
-This version updates the original simple Week 2 CVTC academic portfolio. It still uses only HTML and CSS and is meant to grow over the semester.
+A professional, responsive portfolio for Kyle Meyer’s **IT – Data Analyst** coursework at Chippewa Valley Technical College. Built as a static website for GitHub Pages.
 
-## Files
+## Contents
 
-- `index.html` — homepage (updated to link to Block 1)
-- `block1.html` — new page summarizing all four first-semester/Block 1 courses
-- `README.md` — these instructions
+- `index.html` — homepage, featured coursework, skills, and semester links
+- `block1.html` through `block4.html` — fifteen course overviews and twelve authentic coursework screenshots
+- `images/` — all twelve original assignment screenshots (unchanged; click images to open full size)
+- `assets/styles.css` — shared responsive styling
+- `assets/favicon.svg` — site icon
+- `404.html` — custom not-found page
 
-## Block 1 courses
+All of the existing portfolio course text and prior screenshots were carried forward, with refreshed formatting and a few shorter project captions. Project Management remains excluded. No examples or project results were fabricated for Machine Learning, Data Security & Privacy, or Introductory ETL. The Tableau screenshot on Block 2 remains explicitly labeled a related visualization rather than a Database 2 SQL artifact.
 
-1. Intro to Computers & Programming
-2. Database 1
-3. Systems Analysis & Design
-4. Microsoft Excel
+## Publish to the existing GitHub Pages repository
 
-Each course has a short overview, specific topics/skills, and a clearly marked placeholder for a course assignment or screenshot. The summaries are grounded in the supplied **IT – Data & Analytics Specialist Competencies** PDF.
+1. Download and **extract** the supplied ZIP (do not upload the ZIP as the website).
+2. Open https://github.com/kmeyer43/academic-portfolio and choose **Add file → Upload files** (or use GitHub Desktop).
+3. Upload everything **inside** the extracted `cvtc-final-academic-portfolio` folder into the **root** of the repository. Replace the existing HTML files; include the `assets/` folder and complete `images/` folder.
+4. Commit the changes to your site's publishing branch, usually `main`.
+5. In **Settings → Pages**, check that Pages deploys from `main` and `/(root)` if you use branch deployment.
+6. Verify https://kmeyer43.github.io/academic-portfolio/ and each Block 1–4 page, including several images.
 
-## Published in my existing GitHub repository
+This website has **no build step**, no paid service, and no external JavaScript or image dependencies. It works locally by opening `index.html` in a browser.
 
-Repository: `https://github.com/kmeyer43/academic-portfolio`
-Website: `https://kmeyer43.github.io/academic-portfolio/`
+## Assignment submission
+
+Because the portfolio is hosted online, submit this URL to Canvas:
+
+https://kmeyer43.github.io/academic-portfolio/
+
+The portfolio does not publish automatically when you download the ZIP; the GitHub repository must be updated first.
